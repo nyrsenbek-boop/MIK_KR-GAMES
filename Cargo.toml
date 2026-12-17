@@ -1,0 +1,14 @@
+[package]
+name = "mik_kr_games_dead_signal"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+macroquad = "0.4"
+
+[package.metadata.android]
+package = "com.mikkrgames.deadsignal"
+label = "MIK_KR GAMES"
+min_sdk_version = 26
+target_sdk_version = 35
+build_targets = ["aarch64-linux-android"]
